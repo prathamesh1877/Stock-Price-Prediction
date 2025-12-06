@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEia2JSZmioCiffRK5rQm-OF-jQ9TQoVj-W1CGp_4Pr31SmXJt_YwqYHW1-3hUIXrhEXRS1TR_AnKviy5MHDCQz7b4CmUmHFTOoHwnqPXwu8wAcwibaJCXx8raEkPM055Mqz00puXIpjFEo-OD8CJ-x5liaYrjgnp3BvQm99bHb2kmnybzVZdQ9OYHW5zXA/s320/stock.png"  sizes="16x16">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/header_footer.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/predict.css') }}">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+
+    <h1 class="title">STOCK   PRICE   PREDICTION</h1>
+
+    <div>
+        <nav>
+            <ul>    
+                <a href="/">Home</a>
+                <a href="/train">Training</a>
+                <a href="/predict">Predictions</a>
+                <a href="/team">Team</a>
+                <a href="/contact_us">Contact US</a>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="graph">
+        <iframe src="/static/plots/lstm_plot.html" style="width: 50%; float: left;" frameborder="0" onload="this.style.height=(this.contentDocument.body.scrollHeight+15) +'px';"></iframe>
+        <iframe src="/static/plots/linear_plot.html" style="width: 50%; float: left;" frameborder="0" onload="this.style.height=(this.contentDocument.body.scrollHeight+15) +'px';"></iframe>
+     </div>
+
+    <div class="footer">
+
+        <h2 class="footerh2">About Us</h2>
+        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet iste eaque a veniam illo ex qui maxime fugit non iure totam at Lorem ipsum dolor sit amet  <br>
+            consectetur adipisicing elit. Quae, odit. consequuntur magnam, omnis ut illum fuga! Voluptas, omnis?</p>
+    
+            <div class="icons">
+                <i class="fa fa-facebook"></i>
+                <i class="fa fa-instagram"></i>
+                <i class="fa fa-twitter"></i>
+                <!-- <i class="fa-brands fa-x-twitter"></i> -->
+                <i class="fa fa-linkedin"></i>
+            </div>
+            <!-- <p>Made With  <i class="fa fa-heart"></i> By Us</p> -->
+    
+    </div>
+    
+</body>
+</html>

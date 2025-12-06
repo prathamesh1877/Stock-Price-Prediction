@@ -1,0 +1,45 @@
+.team ,.member{
+    text-align: center;
+}
+.team,.guide{
+    background-color: #f2f9ff;
+}
+
+
+
+.title,.guide {
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.team .members {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+
+.team .photo img {
+    display: block;
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    border-radius: 40%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+.team .member:hover .photo img {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+.team .name {
+    margin-top: 10px;
+}
+
+.name , .rollno ,.profession{
+    color: #3498db;
+    font-size: 20px;
+    font-weight: bolder;
+}

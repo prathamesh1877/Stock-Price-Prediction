@@ -1,0 +1,7 @@
+.graph{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: auto; /* To prevent collapsing of the .graph container */
+}
